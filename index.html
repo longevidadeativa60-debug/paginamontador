@@ -315,7 +315,12 @@
         .hero {
             position: relative;
             overflow: hidden;
-            background-color: var(--white);
+            
+            background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(https://i.ibb.co/mjhD2KP/cabecalho.gif);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;
+            background-size: cover;
             padding: 3rem 0;
         }
 
@@ -340,6 +345,7 @@
 
         .hero-text {
             order: 2;
+            color: #dbeafe;
         }
 
         @media (min-width: 1024px) {
@@ -349,13 +355,13 @@
         }
 
         .hero-title {
-            color: var(--gray-900);
+            color: var(--white);
             margin-bottom: 1rem;
         }
 
         .hero-subtitle {
             font-size: 1.25rem;
-            color: var(--gray-600);
+            color: var(--white);
             margin-bottom: 2rem;
             line-height: 1.6;
         }
@@ -378,14 +384,14 @@
         .badge-icon {
             width: 1.5rem;
             height: 1.5rem;
-            color: var(--primary);
+            color: var(--white);
             margin-bottom: 0.5rem;
         }
 
         .badge-text {
             font-size: 0.875rem;
             font-weight: 600;
-            color: var(--gray-900);
+            color: var(--white);
         }
 
         .cta-group {
@@ -439,7 +445,7 @@
             width: 100%;
             height: auto;
             border-radius: 0.5rem;
-            box-shadow: 0 20px 30px -5px rgba(0, 0, 0, 0.15);
+            box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.5);
             object-fit: cover;
         }
 
@@ -1030,7 +1036,7 @@
                 </div>
 
                 <div class="hero-image fade-in-up">
-                    <img src="https://i.ibb.co/mjhD2KP/cabecalho.gif"  alt="Montador profissional em ação">
+                    <img src="https://i.ibb.co/6RvQvms2/cabecalho1.gif" alt="Montador profissional em ação">
                 </div>
             </div>
         </div>
